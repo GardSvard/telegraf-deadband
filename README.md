@@ -37,7 +37,7 @@ a metric with four parts:
 
 ```
 modbus,device=boiler_1,register=temperature value=21.5 1700000000000000000
-└name┘ └────────── tags ──────────────────┘ └ field ┘ └ timestamp (ns) ─┘
+└name┘ └────────── tags ──────────────────┘ └ field ─┘ └ timestamp (ns) ─┘
 ```
 
 | Part      | Example                              | Used for |
