@@ -1,0 +1,6 @@
+# Built binary (see README: go build -o telegraf-deadband ./cmd/telegraf-deadband)
+/telegraf-deadband
+
+# Go test/coverage artifacts
+*.test
+*.out
